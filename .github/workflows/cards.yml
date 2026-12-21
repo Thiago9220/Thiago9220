@@ -1,0 +1,78 @@
+# Gera os cards de estatísticas do README como SVGs dentro do próprio repositório,
+# sem depender das instâncias públicas (que caem por limite de uso).
+#
+# Por padrão usa o GITHUB_TOKEN, que só enxerga dados públicos. Para incluir os
+# repositórios privados, crie um token (escopos `repo` e `read:user`) e salve como
+# secret `CARDS_TOKEN` em Settings > Secrets and variables > Actions.
+name: Atualizar cards do perfil
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # todo dia, 03:00 no horário de Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/cards.yml"
+
+permissions:
+  contents: write
+
+env:
+  GRS_DARK: "bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&border_radius=6"
+  GRS_LIGHT: "bg_color=ffffff&title_color=0969da&text_color=1f2328&icon_color=0969da&border_color=d0d7de&border_radius=6"
+  LANGS: "layout=compact&langs_count=6&hide=powershell&size_weight=0.5&count_weight=0.5&locale=pt-br"
+  STREAK: "locale=pt_BR&timezone=America/Sao_Paulo&border_radius=6"
+  STREAK_DARK: "background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e"
+  STREAK_LIGHT: "background=ffffff&border=d0d7de&stroke=d0d7de&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=0969da&sideLabels=1f2328&dates=656d76"
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      # Se a API falhar, o passo não grava o card de erro e o SVG anterior continua no repo.
+      - name: Linguagens (escuro)
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&${{ env.LANGS }}&${{ env.GRS_DARK }}
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Linguagens (claro)
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&${{ env.LANGS }}&${{ env.GRS_LIGHT }}
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Sequência (escuro)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        continue-on-error: true
+        with:
+          options: user=${{ github.repository_owner }}&${{ env.STREAK }}&${{ env.STREAK_DARK }}
+          path: profile/streak-dark.svg
+          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Sequência (claro)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        continue-on-error: true
+        with:
+          options: user=${{ github.repository_owner }}&${{ env.STREAK }}&${{ env.STREAK_LIGHT }}
+          path: profile/streak-light.svg
+          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit dos cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "chore: atualiza cards do perfil" || exit 0
+          git push
