@@ -91,10 +91,6 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg">
-    <img alt="Sequência de contribuições" src="./profile/streak-light.svg" height="170">
-  </picture>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
     <img alt="Linguagens mais usadas" src="./profile/top-langs-light.svg" height="170">
   </picture>
