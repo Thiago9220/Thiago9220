@@ -8,7 +8,7 @@
 
 ## Sobre mim
 
-- 💼 Desenvolvedor de sistemas e dados no **PNUD (ONU)** e desenvolvedor de software na **4Quality Tecnologia**.
+- 💼 Desenvolvedor de sistemas e dados no **PNUD (ONU)**.
 - 📊 Passei pelo Núcleo de Ciência de Dados do **CNMP** e pelo **CNJ**, com análises, automações e painéis em Tableau e Power BI.
 - 🎓 Formado em Análise e Desenvolvimento de Sistemas, pós-graduado em Segurança da Informação e cursando Ciência de Dados.
 - 🎮 Também crio jogos que ensinam programação: o [QueryQuest](https://queryquest.com.br/) (SQL) e o [Scriptweaver](https://github.com/Thiago9220/PYTHON-QUEST) (Python).
