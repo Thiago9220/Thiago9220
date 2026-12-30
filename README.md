@@ -21,7 +21,7 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Thiago9220/PYTHON-QUEST">Scriptweaver</a></h3>
       <p>RPG cyberpunk em que você aprende Python escrevendo código de verdade, executado no navegador com Pyodide. Dois atos (fundamentos e ciência de dados), chefes, conquistas, progresso salvo na nuvem e testes que validam cada desafio.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Pyodide</code> <code>Supabase</code> <code>Vitest</code></p>
+      <p><code>React</code> <code>TypeScript</code> <code>Pyodide</code> <code>Vitest</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://queryquest.com.br/">QueryQuest</a></h3>
