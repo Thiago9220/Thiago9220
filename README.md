@@ -13,46 +13,6 @@
 - 🎓 Formado em Análise e Desenvolvimento de Sistemas, pós-graduado em Segurança da Informação e cursando Ciência de Dados.
 - 🎮 Também crio jogos que ensinam programação: o [QueryQuest](https://queryquest.com.br/) (SQL) e o [Scriptweaver](https://github.com/Thiago9220/PYTHON-QUEST) (Python).
 
-## Stack
-
-<table>
-  <tr>
-    <td><b>Linguagens</b></td>
-    <td>
-      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=3178C6">
-      <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=F7DF1E">
-      <img alt="Python" src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=FFD43B">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Front-end e mobile</b></td>
-    <td>
-      <img alt="React" src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=61DAFB">
-      <img alt="React Native" src="https://img.shields.io/badge/React%20Native-21262d?style=flat-square&logo=expo&logoColor=FFFFFF">
-      <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-21262d?style=flat-square&logo=tailwindcss&logoColor=38BDF8">
-      <img alt="Vite" src="https://img.shields.io/badge/Vite-21262d?style=flat-square&logo=vite&logoColor=A78BFA">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Back-end e bancos</b></td>
-    <td>
-      <img alt="Node.js" src="https://img.shields.io/badge/Node.js-21262d?style=flat-square&logo=nodedotjs&logoColor=5FA04E">
-      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=05998B">
-      <img alt="Django" src="https://img.shields.io/badge/Django-21262d?style=flat-square&logo=django&logoColor=44B78B">
-      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=699EEB">
-      <img alt="Supabase" src="https://img.shields.io/badge/Supabase-21262d?style=flat-square&logo=supabase&logoColor=3FCF8E">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Dados e ferramentas</b></td>
-    <td>
-      <img alt="Pandas" src="https://img.shields.io/badge/Pandas-21262d?style=flat-square&logo=pandas&logoColor=FFCA00">
-      <img alt="Docker" src="https://img.shields.io/badge/Docker-21262d?style=flat-square&logo=docker&logoColor=2496ED">
-      <img alt="Vitest" src="https://img.shields.io/badge/Vitest-21262d?style=flat-square&logo=vitest&logoColor=FCC72B">
-      <img alt="Git" src="https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=F05032">
-    </td>
-  </tr>
-</table>
 
 ## Projetos em destaque
 
