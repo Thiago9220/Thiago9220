@@ -47,19 +47,6 @@
   </tr>
 </table>
 
-## Estatísticas
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
-    <img alt="Linguagens mais usadas" src="./profile/top-langs-light.svg" height="170">
-  </picture>
-</p>
-
-## Contato
-
-Aberto a conversas sobre desenvolvimento web, dados e projetos educacionais.
-
 <a href="https://www.linkedin.com/in/thiago-ramos-8b6179185/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
 <a href="https://thiago9220.github.io/portfolio/"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-21262d?style=flat-square&logo=githubpages&logoColor=58A6FF"></a>
 <a href="https://queryquest.com.br/"><img alt="QueryQuest" src="https://img.shields.io/badge/QueryQuest-21262d?style=flat-square&logo=googlechrome&logoColor=58A6FF"></a>
